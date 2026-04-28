@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bright Future Academy</title>
+  <meta name="description" content="Best coaching institute website demo with modern UI and animations" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    .bubble {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(59,130,246,0.2);
+      animation: float 10s infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-50px); }
+      100% { transform: translateY(0px); }
+    }
+
+    /* Smooth marquee */
+    .marquee {
+      overflow: hidden;
+      position: relative;
+    }
+    .marquee-content {
+      display: inline-block;
+      white-space: nowrap;
+      animation: marquee 15s linear infinite;
+    }
+    @keyframes marquee {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+<!-- NAVBAR -->
+<nav class="fixed w-full bg-gray-300 shadow z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold text-blue-600">Bright Future</h1>
+    <div class="space-x-6 hidden md:block text-pink-600 ">
+      <a href="#" class="text-blue-800 hover:text-blue-800">Home</a>
+      <a href="#courses" class="hover:text-blue-600">Courses</a>
+      <a href="#contact" class="hover:text-blue-600">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="relative h-screen flex items-center justify-center text-center overflow-hidden bg-cover bg-center" style="background-image: url('assets/BgImage.jpg');">
+  <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+
+  <div class="bubble w-40 h-40 top-10 left-10"></div>
+  <div class="bubble w-60 h-60 bottom-10 right-10"></div>
+
+  <div class="relative text-white" data-aos="fade-up">
+    <h1 class="text-4xl md:text-6xl font-bold">Admissions Open 2026</h1>
+    <p class="mt-4 text-lg">Best Coaching for Class 6–12</p>
+    <a href="#contact" class="mt-6 inline-block bg-blue-500 text-white px-6 py-3 rounded-full hover:bg-blue-600 transition">Apply Now</a>
+  </div>
+</section>
+
+<!-- MARQUEE (FIXED BELOW HERO) -->
+<div class="bg-red-600 text-black py-2">
+  <div class="marquee">
+    <div class="marquee-content font-semibold">
+      🔥 Special Offer: Flat 30% Off on New Admissions | Limited Time Only 🔥
+    </div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="py-16 px-6 text-center">
+  <h2 class="text-3xl font-bold mb-10" data-aos="fade-up">Why Choose Us</h2>
+  <div class="grid md:grid-cols-4 gap-6">
+    <div data-aos="zoom-in" class="p-6 shadow-lg rounded-xl bg-blue-50">Experienced Teachers</div>
+    <div data-aos="zoom-in" class="p-6 shadow-lg rounded-xl bg-blue-50">Weekly Tests</div>
+    <div data-aos="zoom-in" class="p-6 shadow-lg rounded-xl bg-blue-50">Small Batches</div>
+    <div data-aos="zoom-in" class="p-6 shadow-lg rounded-xl bg-blue-50">Doubt Support</div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section id="courses" class="py-16 bg-gray-100 px-6 text-center">
+  <h2 class="text-3xl font-bold mb-10" data-aos="fade-up">Our Courses</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="p-6 bg-white rounded-xl shadow hover:scale-105 transition" data-aos="fade-up">Class 6-8 Foundation</div>
+    <div class="p-6 bg-white rounded-xl shadow hover:scale-105 transition" data-aos="fade-up">Class 9-10 Boards</div>
+    <div class="p-6 bg-white rounded-xl shadow hover:scale-105 transition" data-aos="fade-up">Class 11-12</div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="py-16 px-6 text-center bg-white">
+  <h2 class="text-3xl font-bold mb-10" data-aos="fade-up">Gallery</h2>
+
+  <div id="gallery" class="grid grid-cols-2 md:grid-cols-3 gap-4 max-w-6xl mx-auto">
+    <!-- First 6 visible -->
+    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" class="gallery-img rounded-lg shadow cursor-pointer" />
+    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754" class="gallery-img rounded-lg shadow cursor-pointer" />
+    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754" class="gallery-img rounded-lg shadow cursor-pointer" />
+    <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b" class="gallery-img rounded-lg shadow cursor-pointer" />
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" class="gallery-img rounded-lg shadow cursor-pointer" />
+    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" class="gallery-img rounded-lg shadow cursor-pointer" />
+
+    <!-- Hidden images -->
+    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754" class="gallery-img hidden extra rounded-lg shadow cursor-pointer" />
+    <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b" class="gallery-img hidden extra rounded-lg shadow cursor-pointer" />
+    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754" class="gallery-img hidden extra rounded-lg shadow cursor-pointer" />
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" class="gallery-img hidden extra rounded-lg shadow cursor-pointer" />
+    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" class="gallery-img hidden extra rounded-lg shadow cursor-pointer" />
+    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754" class="gallery-img hidden extra rounded-lg shadow cursor-pointer" />
+  </div>
+
+  <!-- Load More Button -->
+  <button onclick="loadMore()" class="mt-8 bg-blue-600 text-white px-6 py-3 rounded-full hover:bg-blue-700">
+    Load More
+  </button>
+</section>
+
+<!-- IMAGE MODAL -->
+<div id="modal" class="fixed inset-0 bg-black bg-opacity-80 hidden items-center justify-center z-50">
+  <img id="modalImg" class="max-w-3xl w-full rounded-lg" />
+</div>
+
+<!-- TESTIMONIAL -->
+<section class="py-16 px-6 text-center">
+  <h2 class="text-3xl font-bold mb-10" data-aos="fade-up">Testimonials</h2>
+  <div class="max-w-xl mx-auto" data-aos="fade-up">
+    <p>"Mere bete ne 92% score kiya, thanks to this coaching!"</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-16 bg-blue-600 text-white text-center">
+  <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+  <p>Call: 9876543210</p>
+  <a href="https://wa.me/919876543210" class="mt-4 inline-block bg-white text-blue-600 px-6 py-3 rounded-full">WhatsApp Now</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-6 text-center text-blue-500 bg-gray-300">
+  © 2026 Bright Future Academy
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+
+// Load More Function
+let expanded = false;
+function loadMore() {
+  const extras = document.querySelectorAll('.extra');
+  const btn = document.querySelector('button[onclick="loadMore()"]');
+
+  if (!expanded) {
+    extras.forEach(el => el.classList.remove('hidden'));
+    btn.innerText = 'Show Less';
+    expanded = true;
+  } else {
+    extras.forEach(el => el.classList.add('hidden'));
+    btn.innerText = 'Load More';
+    expanded = false;
+    window.scrollTo({ top: document.getElementById('gallery').offsetTop - 100, behavior: 'smooth' });
+  }
+}
+
+// Image Click Modal
+const images = document.querySelectorAll('.gallery-img');
+const modal = document.getElementById('modal');
+const modalImg = document.getElementById('modalImg');
+
+images.forEach(img => {
+  img.addEventListener('click', () => {
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    modalImg.src = img.src;
+  });
+});
+
+modal.addEventListener('click', () => {
+  modal.classList.add('hidden');
+});
+</script>
+
+</body>
+</html>
